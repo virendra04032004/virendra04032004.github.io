@@ -1,31 +1,60 @@
-# Virendra Kshirsagar | Portfolio
-React and Vite. Node 22.12+ or 24 recommended. Run npm ci, npm test, then npm run dev. Build with npm run build. Serve dist over HTTP with npm run preview.
+# VK. — Personal Portfolio
 
-- src/App.jsx contains the site and the eight-film browser adaptation of AURA Discover. It uses a local sample catalogue and never queries a streaming service.
-- src/data.js contains the editable profile, internships, skills, film sample and courses.
-- src/kmeans.js and src/Lab.jsx implement three-dimensional Lloyd iterations on seeded synthetic points. The centres start at selected observations. Empty clusters keep their previous centres.
-- src/index.css controls layout, colours and the desk hotspots. The desk is generated artwork. AURA uses the project’s own splash artwork.
-- public/Virendra_Kshirsagar_Resume.pdf is the public download. To revise, edit scripts/generate_resume.py and pass the original October data science PDF as the first argument and the portfolio URL as the second. Requires Python, PyMuPDF, fontTools and ReportLab. Contact uses the visitor’s email client. No submissions are stored.
-- The site uses relative URLs and can be hosted at a subpath. For Cloudflare Pages connect the GitHub repository, set npm run build and dist, and use main as production branch.
+[![Live portfolio](https://img.shields.io/badge/Explore%20the%20portfolio-F18B50?style=flat-square&logo=githubpages&logoColor=white)](https://virendra04032004.github.io/)
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7664C6?style=flat-square&logo=vite&logoColor=white)
 
-## Browser demos
-Discover uses eight local AI-illustrated sample posters. AutoML trains four configurations on synthetic data and compares validation errors in the browser. Neither demo requires credentials or a backend. The desk uses separate daytime and nighttime artwork with reduced-motion support.
+Hey, I'm **Virendra Kshirsagar**, an AI & Data Science graduate based in Pune, India.
 
-## Publish to GitHub Pages
-Extract the ZIP, open a terminal in this folder and run `bash publish.sh`.
-The script installs Git/GitHub CLI if needed, opens GitHub sign-in, checks that your
-account is virendra04032004, creates a PUBLIC repository named virendra04032004.github.io,
-pushes the portfolio source and enables the included GitHub Actions workflow.
-The website and its résumé contain the contact details approved for publication.
-No personal GitHub credentials are included in this ZIP.
+I built this portfolio to share my projects, technical interests and experience in machine learning and software development. It's also a little corner of the internet where I can turn ideas into things people can actually try.
 
-Check https://github.com/virendra04032004/virendra04032004.github.io/actions for the workflow.
-If Pages is not enabled, open the repository's Settings > Pages and set Source to GitHub Actions.
-Rerun the workflow from Actions if needed. The address after successful deployment is
-https://virendra04032004.github.io/. No custom domain or payment is required.
-If the script reports an existing repository, stop and review it before replacing files.
+**[Visit my portfolio ↗](https://virendra04032004.github.io/)**
 
-### Future edits
-From the repository folder, run npm ci, npm test and npm run build to test locally.
-Commit intended changes and push to main. The workflow tests and publishes the changes.
-The bundled PDF links to the GitHub Pages URL.
+## Explore the portfolio
+
+| | What you'll find |
+| --- | --- |
+| 📺 **AURA TV & Discover** | A browser demo of my Android TV entertainment discovery system. Pick a film through a knockout tournament. |
+| 🧪 **Dynamic AutoML** | Compare regression models on sample datasets and explore how predictions change. |
+| 📊 **K-means in 3D** | Run an interactive clustering experiment and watch the centroids converge. |
+| ☕ **My desk & skills** | Explore my skills, experience and interests through an interactive desk, a coffee mug and light/dark themes. |
+
+[Explore my work](https://virendra04032004.github.io/#work) · [Try the ML Lab](https://virendra04032004.github.io/#lab)
+
+The Discover and AutoML demos are interactive browser adaptations of my projects. They use local sample data and require no API keys or backend services.
+
+## Built with
+
+- **React, JavaScript & Vite** — frontend and interactive demonstrations
+- **CSS** — responsive layouts, theme switching and animations
+- **GitHub Actions & GitHub Pages** — automated builds, tests and deployment
+
+## Run locally
+
+Requires Node.js 22.12+ or 24.
+
+```bash
+git clone https://github.com/virendra04032004/virendra04032004.github.io.git
+cd virendra04032004.github.io
+npm ci
+npm run dev
+```
+
+To run the tests and create a production build:
+
+```bash
+npm test
+npm run build
+npm run preview
+```
+
+The production build is written to `dist/`. GitHub Actions runs the tests and publishes the compiled site when changes are pushed to `main`.
+
+## Let's connect
+
+I'm open to opportunities in AI, machine learning, data science and software engineering.
+
+[Portfolio](https://virendra04032004.github.io/) · [LinkedIn](https://www.linkedin.com/in/virendra-kshirsagar) · [Résumé](https://virendra04032004.github.io/Virendra_Kshirsagar_Resume.pdf) · [Email](mailto:virendra04032004@gmail.com)
+
+---
+*Built with curiosity, coffee and a love for learning.*
